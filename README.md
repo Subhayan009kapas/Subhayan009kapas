@@ -4,7 +4,7 @@
 - 🎓 **B.Tech in Computer Science & Engineering** – UEM Jaipur (2026)
 - ☁️ **Salesforce Certified Platform Administrator**
 - ⚡ Hands-on experience with **Salesforce Development, Apex, LWC, SOQL, Flows, and Salesforce Security**
-- 💻 Full-Stack Developer working with **React.js, FastAPI, Python, and SQL**
+- 💻 Full-Stack Developer working with **React.js,TypeScript, FastAPI, Python, and SQL**
 - 🛠️ Exploring **Docker, AWS, REST APIs, PostgreSQL, and Backend Development**
 - 🌱 Currently expanding my knowledge of **Agentforce, Salesforce Data Cloud, and Cloud Technologies**
 - 🚀 Passionate about building scalable applications and solving real-world problems through technology.
